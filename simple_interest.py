@@ -14,9 +14,9 @@ if __name__== "__main__":
             t = float(sys.argv[3])
         else:
             #case 2: no arguments passed (for console use)
-            p = 300
-            r = 2.5
-            t = 5
+            p = float(input("Enter the principle amount: "))
+            r = float(input("Enter the rate of interest(%): "))
+            t = float(input("Enter the time in years: "))
             
         print("\n===progrm parameters===")
         print("principal amount: ", p)  
